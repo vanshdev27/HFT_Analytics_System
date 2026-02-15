@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Environments
+venv/
+__pycache__/
+
+# Data and Models
+data/raw/*.csv
+models/*.h5
+
+# OS files
+.DS_Store
