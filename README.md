@@ -1,4 +1,4 @@
-# High-Frequency Trading (HFT) Analytics Warehouse & ML Pipeline
+# High-Frequency Trading-HFT Analytics Warehouse & ML Pipeline
 
 An end-to-end data engineering and deep learning system built to ingest, warehouse, and predict micro-price movements for crypto assets.
 
